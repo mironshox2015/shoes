@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nike</title>
+    <link rel="stylesheet" href="https://cloudflare.com"
+        integrity="sha512-1ycn6IcaQQ40/MKBW2W4Rhis/DbILU74C1vSrLJxCq57o941Ym01SwNsOMqvEBFlcgUa6xLiPY/NS5R+E6ztJQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <header class="navbar">
+        <div class="nav-container">
+            <div class="nav-left">
+                <div class="logo">sneakers</div>
+                <nav class="nav-links">
+                    <a href="#">Collections</a>
+                    <a href="#">Men</a>
+                    <a href="#" class="active">Women</a>
+                    <a href="#">About</a>   
+                    <a href="#">Contact</a>
+                </nav>
+            </div>
+            <div class="nav-right">
+                <div class="cart-wrapper">
+                    <i class="fas fa-shopping-cart cart-icon" id="cart-icon-btn"></i>
+                    <span class="cart-badge" id="cart-badge">0</span>
+                    
+                    <div class="cart-dropdown" id="cart-dropdown">
+                        <div class="cart-header">Cart</div>
+                        <div class="cart-body" id="cart-body">
+                            <p class="empty-msg">Your cart is empty.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="profile-pic">
+                    <img src="./img/aa633b919aa79bb2b74839c67a9263940bbce297.png" alt="png">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="product-container">
+
+        <section class="product-gallery">
+            <div class="main-image">
+                <img id="main-prod-img" src="./img/Rectangle.png" alt="Asosiy Krossovka">
+            </div>
+            <div class="thumbnails">
+                <div class="thumb active"><img src="./img/Rectangle Copy.png" alt="Krossovka 1"></div>
+                <div class="thumb"><img src="./img/Rectangle Copy 2.png" alt="Krossovka 2"></div>
+                <div class="thumb"><img src="./img/Rectangle Copy 3.png" alt="Krossovka 3"></div>
+                <div class="thumb"><img src="./img/Rectangle Copy 4.png" alt="Krossovka 4"></div>
+            </div>
+        </section>
+
+        <section class="product-info">
+            <span class="company-tag">SNEAKER COMPANY</span>
+            <h1 class="product-title">Fall Limited Edition Sneakers</h1>
+            <p class="product-description">
+                These low-profile sneakers are your perfect casual wear companion. Featuring a durable rubber outer
+                sole, they'll withstand everything the weather can offer.
+            </p>
+
+            <div class="price-container">
+                <div class="current-price">
+                    <span class="price">$125.00</span>
+                    <span class="discount">50%</span>
+                </div>
+                <div class="old-price">$250.00</div>
+            </div>
+
+            <div class="purchase-actions">
+                <div class="quantity-selector">
+                    <button class="qty-btn" id="minus-btn">-</button>
+                    <span class="qty-number" id="qty-val">0</span>
+                    <button class="qty-btn" id="plus-btn">+</button>
+                </div>
+                <button class="add-to-cart-btn" id="add-to-cart">
+                    <span>🛒</span> Add to cart
+                </button>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="./script.js"></script>
+</body>
+
+</html>
